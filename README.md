@@ -1,6 +1,6 @@
 # Gestão Financeira — Instaladores
 
-Instaladores do sistema **Gestão Financeira** (MigSoftware · Solução Sob Medida).
+Instaladores do sistema **Gestão Financeira** (Miguelneto.Dev).
 
 Este repositório guarda **somente os arquivos de instalação**. O código-fonte do sistema é privado.
 
